@@ -1,0 +1,1070 @@
+[
+  {
+    "file": "results/comparison.csv",
+    "rows": 46,
+    "source": "候选对比",
+    "sha256": "7f4d628287fca2a489a8a1e7f2c28e23f07adadcc00242c79b67bff7fd82d74c"
+  },
+  {
+    "file": "results/rolling.csv",
+    "rows": 24,
+    "source": "七天滚动",
+    "sha256": "be5498540b8250f58c12a710b2a9f25017038b046d26c5be58d4a15b2a495532"
+  },
+  {
+    "file": "results/daily.csv",
+    "rows": 49,
+    "source": "分日复核",
+    "sha256": "ca7a64b9db7aa60f671b8050a92dcaff2b3ece837084b08f6d611ea83bb344b1"
+  },
+  {
+    "file": "results/price-sensitivity.csv",
+    "rows": 6,
+    "source": "高价档报价比较",
+    "sha256": "c1d9e49daeed834284eaa698221a46e2dc7b9e794339c8f468e5c19a909c0e8a"
+  },
+  {
+    "file": "results/accruals.csv",
+    "rows": 8241,
+    "source": "分笔复核",
+    "sha256": "97953a7a686ace25ddcd8e6c89541fafdff3b1673d5992748a6249a32304dd0e"
+  },
+  {
+    "file": "term-study/weights.csv",
+    "rows": 688,
+    "source": "仓位敏感性",
+    "sha256": "c56bdfc04d454743a575afda59cd5c6e3974e465662939537d8d4a71c0df3f91"
+  },
+  {
+    "file": "term-study/quotes.csv",
+    "rows": 368,
+    "source": "固定报价对照",
+    "sha256": "17f73429baa822e837ae6e485fc97df4091088e0f593c0c6ef722d0974a4b040"
+  },
+  {
+    "file": "term-study/triggers.csv",
+    "rows": 480,
+    "source": "触发条件敏感性",
+    "sha256": "16aff68c47465bbaa5910ebae7415c4d510a48e8365e20973c67d7a5c6e6a355"
+  },
+  {
+    "file": "term-study/strategies.csv",
+    "rows": 2880,
+    "source": "同条件比较",
+    "sha256": "f8e96b9f70c59d1ae82b7f86719d479ff4ea683b3484129449b031096284c7fd"
+  },
+  {
+    "file": "term-study/rolling.csv",
+    "rows": 864,
+    "source": "滚动七日",
+    "sha256": "ee9cc9a1faf28748078dab12ec690912f1341cae6d7997435826c0f4f33e401f"
+  },
+  {
+    "file": "term-study/signal-windows.csv",
+    "rows": 6,
+    "source": "提价窗口",
+    "sha256": "c94f87d2653be5b845972ff894397876f21f6fe9cd3a5d1fa76be491a5b8a0dc"
+  },
+  {
+    "file": "term-study/daily.csv",
+    "rows": 28,
+    "source": "三档每日模拟",
+    "sha256": "8a024418f8ff3d3f00207a0e8da050218264a9fb78dcff33b65c4b0508359518"
+  },
+  {
+    "file": "term-study/accruals.csv",
+    "rows": 4253,
+    "source": "三档逐笔模拟",
+    "sha256": "f2ec3cda7021eea1b50c3fcb683e1f6bda64c7428f673ed23b0f9f8aba9d0df4"
+  },
+  {
+    "file": "term-study/book-summary.csv",
+    "rows": 28,
+    "source": "短时公开盘口",
+    "sha256": "2b08c38804bf118f34de21d91ff7561e5f2e94fb83a2b5b42a244a68eaa8a43d"
+  },
+  {
+    "file": "term-study/frr-queue.csv",
+    "rows": 30,
+    "source": "实测大额FRR",
+    "sha256": "b3b53bbca9ada1a882e9f577d3f707b8a522399fe7f77b6cabc4760fa9569fc4"
+  },
+  {
+    "file": "category/book-match.csv",
+    "rows": 207,
+    "source": "12月26日晚盘口逐档核对",
+    "sha256": "82b48146a451bfeed0e0f7c82ddb9907a32cbc8a644144cb8070b86e1e3aa772"
+  },
+  {
+    "file": "category/batches.csv",
+    "rows": 301,
+    "source": "三分钟内同价成交10万以上",
+    "sha256": "38ce30fd5f7da51d6a952b78730a1f8dbcd9b28b73df0bf5d76ee96092ed7c38"
+  },
+  {
+    "file": "category/distance.csv",
+    "rows": 8,
+    "source": "利率距离敏感性",
+    "sha256": "f586e6a53e1b4a947ab18a9977b6c2bd1a1a70bd92ec065a9f4ff9039e8798a0"
+  },
+  {
+    "file": "category/large.csv",
+    "rows": 55,
+    "source": "百万以上55笔",
+    "sha256": "2a887d59707d889097467f12f01b4b66f0474f334d37662da2b6e42f202ded27"
+  },
+  {
+    "file": "annual/market.csv",
+    "rows": 8,
+    "source": "market",
+    "sha256": "0bca3aa0d339a89e0c860323d3353e957e479bf6a0dc56fd072cfb29c2fc13c4"
+  },
+  {
+    "file": "annual/scenarios.csv",
+    "rows": 2808,
+    "source": "scenarios",
+    "sha256": "8cd88ce7d4b8378f0435de0d94dd90b5c24862773724c891b77d9e6e4800f9c8"
+  },
+  {
+    "file": "annual/targets.csv",
+    "rows": 1272,
+    "source": "targets",
+    "sha256": "e37053c71d376d56e7a61552150bf18bbbf681043c4b14714d7a662ce038ae53"
+  },
+  {
+    "file": "clock/two-day-samples.csv",
+    "rows": 24,
+    "source": "两天期成交时间抽样",
+    "sha256": "4effb606f9cd7e24c2de1c55ec0f8b41f1516025fe25b67279dac5505fccbb33"
+  },
+  {
+    "file": "clock/all_clock_and_nonclock_events.csv",
+    "rows": 24,
+    "source": "all_clock_and_nonclock_events",
+    "sha256": "00b06e0e79ef0ff0e662415ca6d43dd68de89061ec370df041ef2af0568ea7bd"
+  },
+  {
+    "file": "clock/block_sensitivity_1m.csv",
+    "rows": 108,
+    "source": "block_sensitivity_1m",
+    "sha256": "0f9de5804f341ea91b6d7db4032a8507d59d7d408bdef3505b2675ca374a5b03"
+  },
+  {
+    "file": "clock/block_sensitivity_3m.csv",
+    "rows": 108,
+    "source": "block_sensitivity_3m",
+    "sha256": "0d5ba7512f2ba39e144d02da0fbd9230144c535e1011b921d2108847645ed4cd"
+  },
+  {
+    "file": "clock/calendar_1m.csv",
+    "rows": 18,
+    "source": "calendar_1m",
+    "sha256": "abba233c1c49b932a4e58c6fb8c1dd4a77594c63cba84b62c68f5a8d1a02f5da"
+  },
+  {
+    "file": "clock/calendar_3m.csv",
+    "rows": 18,
+    "source": "calendar_3m",
+    "sha256": "4516583e307c9a1c1a6b25f921f5f6cd3b0bf0d03f7ce48c7951eede62e9d8d3"
+  },
+  {
+    "file": "clock/cash_trial.csv",
+    "rows": 3888,
+    "source": "cash_trial",
+    "sha256": "97d3c51ba1dd25aa4e293f47b1a8db58201571a97126c9816d271ae2c3206c26"
+  },
+  {
+    "file": "clock/consecutive.csv",
+    "rows": 108,
+    "source": "consecutive",
+    "sha256": "b4ebe8dc5293c8751cd83cebd15a818ccd2e46eed604a067989645b69a894c3f"
+  },
+  {
+    "file": "clock/decay_1m.csv",
+    "rows": 13,
+    "source": "decay_1m",
+    "sha256": "b333fa8e16dabd41c2d2d480e362a3b51a98be169cfde86c01d53a599e517638"
+  },
+  {
+    "file": "clock/decay_3m.csv",
+    "rows": 13,
+    "source": "decay_3m",
+    "sha256": "f324389df45d6bde9572f70156b48b34a09fb73d05abfafa00e68820883e6f13"
+  },
+  {
+    "file": "clock/episode_detail_1m.csv",
+    "rows": 85,
+    "source": "episode_detail_1m",
+    "sha256": "5c184d8c6a576faaa7a1d8d74165c035eb1aa791604b9d128bb4dd0633c1f0ef"
+  },
+  {
+    "file": "clock/episode_detail_3m.csv",
+    "rows": 99,
+    "source": "episode_detail_3m",
+    "sha256": "b4914696608ac57978a99e2e47d24579736fba4b855c2b922ced6e4dd613f7bd"
+  },
+  {
+    "file": "clock/episode_repeat_1m.csv",
+    "rows": 5,
+    "source": "episode_repeat_1m",
+    "sha256": "e00530b399d0deda153898791da897a28826852395b576d1d5550fd75e33d67c"
+  },
+  {
+    "file": "clock/episode_repeat_3m.csv",
+    "rows": 5,
+    "source": "episode_repeat_3m",
+    "sha256": "877b0c93f8093315142f6c8ee4ac4129da447433e7dc1f003b68fad11f55fcba"
+  },
+  {
+    "file": "clock/episode_width.csv",
+    "rows": 18,
+    "source": "episode_width",
+    "sha256": "ef626211f77a61ae0a003aeccc18cc097876ac553adc319a290b02c0015800e4"
+  },
+  {
+    "file": "clock/episodes_1m.csv",
+    "rows": 18,
+    "source": "episodes_1m",
+    "sha256": "20406649331a0acb440d6563670d1505508f246cc5c9876828a9c691bd003728"
+  },
+  {
+    "file": "clock/episodes_3m.csv",
+    "rows": 21,
+    "source": "episodes_3m",
+    "sha256": "cdd6aaf549d7db4547deaca95b00708b685217e2b009f1864680bd8192a6b01e"
+  },
+  {
+    "file": "clock/excess_Frr.csv",
+    "rows": 7,
+    "source": "excess_Frr",
+    "sha256": "9c40ef099474ad6294046ba7b3e79d7c1ff8791baf9ed586f4b4ebb19aa22a26"
+  },
+  {
+    "file": "clock/frr_seconds_context.csv",
+    "rows": 5,
+    "source": "frr_seconds_context",
+    "sha256": "ee2c0cb1bae736b2932767d710be9309ee5f3e83c1015b17fb8fd25b675ad805"
+  },
+  {
+    "file": "clock/fUSD_calendar.csv",
+    "rows": 1236,
+    "source": "fUSD_calendar",
+    "sha256": "17041b731ecf4680d421979b36a2744a353507003ee7f5269728780a37498e3c"
+  },
+  {
+    "file": "clock/fUSD_concentration.csv",
+    "rows": 12,
+    "source": "fUSD_concentration",
+    "sha256": "fd3b3a918e3c73715493ed7fc705542bc21ae49f5bc844c497e63c36f4bb2757"
+  },
+  {
+    "file": "clock/fUSD_daily.csv",
+    "rows": 84,
+    "source": "fUSD_daily",
+    "sha256": "5e7d2591fc2169f589297a64c762ee4fb66ee027730ff1de3ca9afe4286b34b3"
+  },
+  {
+    "file": "clock/fUSD_discrepancies.csv",
+    "rows": 0,
+    "source": "fUSD_discrepancies",
+    "sha256": "b8140a36472aecbecf823cbcb2b181fffaaf1c3261337e4416532053fd4b90a7"
+  },
+  {
+    "file": "clock/fUSD_months.csv",
+    "rows": 52,
+    "source": "fUSD_months",
+    "sha256": "2eee8a1fe6b5997069966795add1b2e6fbffd2ffb082468dfe0527352c6eea2c"
+  },
+  {
+    "file": "clock/fUSD_phase.csv",
+    "rows": 80,
+    "source": "fUSD_phase",
+    "sha256": "6e291670652fe25a4a4edc3e9b6f40817a5dcdb0b1e59b9337fc4759af7bb657"
+  },
+  {
+    "file": "clock/fUSD_relative.csv",
+    "rows": 5,
+    "source": "fUSD_relative",
+    "sha256": "13bbb3a599012ced3041a95643f8bbf8073e4f747ed9fe2b793722fb84d91b4f"
+  },
+  {
+    "file": "clock/fUSD_seconds.csv",
+    "rows": 720,
+    "source": "fUSD_seconds",
+    "sha256": "a8ad57e9fd2b618f3a31434b93d7a698c26d3ec28e56a2849bcc2c3fb6f92ee0"
+  },
+  {
+    "file": "clock/fUSD_seconds20min.csv",
+    "rows": 4800,
+    "source": "fUSD_seconds20min",
+    "sha256": "50d285ec6d05ce5eff46c17f71daf8b101cf08207ddbd3250963de356304f0cd"
+  },
+  {
+    "file": "clock/fUSD_signals.csv",
+    "rows": 1018,
+    "source": "fUSD_signals",
+    "sha256": "0825ac734cb2b9d6fb033ad727e41bbb780eb382fccc8d915082e3a6e4068553"
+  },
+  {
+    "file": "clock/fUSD_signals_3m.csv",
+    "rows": 346,
+    "source": "fUSD_signals_3m",
+    "sha256": "0dd9785d636d33e4cde97142821e36aa29cc907fc137a94d78cf896be8633609"
+  },
+  {
+    "file": "clock/fUSD_tenor.csv",
+    "rows": 20,
+    "source": "fUSD_tenor",
+    "sha256": "f2b64d22592a544bce94037bbb7210443a4110cd528c0c3c4a8515b66c233a06"
+  },
+  {
+    "file": "clock/fUSD_thresholds.csv",
+    "rows": 24,
+    "source": "fUSD_thresholds",
+    "sha256": "a95f59677eb95d293395155648773cd5d7877eccc6e7a6937d72e03190737f3f"
+  },
+  {
+    "file": "clock/fUSD_window_widths.csv",
+    "rows": 168,
+    "source": "fUSD_window_widths",
+    "sha256": "85a9d6fef707890f149d15acc47a04b1adf168cabb971f080ad77960bf496e22"
+  },
+  {
+    "file": "clock/fUST_calendar.csv",
+    "rows": 1545,
+    "source": "fUST_calendar",
+    "sha256": "a284c06be9e2cebb320570697c5dab92a24ddd11581a31ef26baf17e34a46a10"
+  },
+  {
+    "file": "clock/fUST_concentration.csv",
+    "rows": 18,
+    "source": "fUST_concentration",
+    "sha256": "6ea271b9f75fc9a63c7c6b867ffd871ad8c2ad538ee4d6f667d743e0101e42b2"
+  },
+  {
+    "file": "clock/fUST_daily.csv",
+    "rows": 498,
+    "source": "fUST_daily",
+    "sha256": "4e76d7c1d4c11a6e7560238f1a6530ad7a4ec444abece9de53a3d70062db8d3c"
+  },
+  {
+    "file": "clock/fUST_discrepancies.csv",
+    "rows": 129,
+    "source": "fUST_discrepancies",
+    "sha256": "158d1ad3bf59b830e5c0724a9bd303af5d74a64690c917e1382323d440e6d0fb"
+  },
+  {
+    "file": "clock/fUST_months.csv",
+    "rows": 78,
+    "source": "fUST_months",
+    "sha256": "c2796685117595fbcdb197cb74fd294645995069cc87385b35c8ff10b1f16400"
+  },
+  {
+    "file": "clock/fUST_phase.csv",
+    "rows": 120,
+    "source": "fUST_phase",
+    "sha256": "9b52ee312f98835f7df73fe889e5b7f741f3fbddd2683af8c47d6e20459dd95c"
+  },
+  {
+    "file": "clock/fUST_reactive.csv",
+    "rows": 2880,
+    "source": "fUST_reactive",
+    "sha256": "66322ea8311f1535ec5ffbd2016212b4e75f9f1104c144ca362c1bb0706286f7"
+  },
+  {
+    "file": "clock/fUST_relative.csv",
+    "rows": 5,
+    "source": "fUST_relative",
+    "sha256": "f127490267f9b17714d8ea2b6f42be10c10d25dc92fb230aef186bbe9ffbdab9"
+  },
+  {
+    "file": "clock/fUST_seconds.csv",
+    "rows": 1080,
+    "source": "fUST_seconds",
+    "sha256": "30ef8383d96c97122e1745c421d9fb09583dbcfa0e7c0756a6514a99b68a5ca5"
+  },
+  {
+    "file": "clock/fUST_seconds20min.csv",
+    "rows": 7200,
+    "source": "fUST_seconds20min",
+    "sha256": "4527d09f1faa20b006bd4616a8b633880bcab9607fba589b49b6f7cf8916ecf3"
+  },
+  {
+    "file": "clock/fUST_signals.csv",
+    "rows": 1433,
+    "source": "fUST_signals",
+    "sha256": "c5d8c97e00d1cc5f0b96851114b7bb9da2e73172e658966a0afc3af25aab5a2c"
+  },
+  {
+    "file": "clock/fUST_signals_3m.csv",
+    "rows": 605,
+    "source": "fUST_signals_3m",
+    "sha256": "de098dc7f84f0a76f05c528aa96ae1b7850da61595a640ab51a141a4820083c4"
+  },
+  {
+    "file": "clock/fUST_tenor.csv",
+    "rows": 30,
+    "source": "fUST_tenor",
+    "sha256": "6073811eca1c41f31529b7f755866eda44f871b1641bbad37bb6bcd1d9f2ac83"
+  },
+  {
+    "file": "clock/fUST_thresholds.csv",
+    "rows": 36,
+    "source": "fUST_thresholds",
+    "sha256": "afa5525911bf30d1b43a36d67e47806d60bb26111fb504f09655a56900a564c4"
+  },
+  {
+    "file": "clock/fUST_window_widths.csv",
+    "rows": 252,
+    "source": "fUST_window_widths",
+    "sha256": "20b2e481914444881b811ccb1b9d7331a1ad66a4569eebe150468b9a317a591d"
+  },
+  {
+    "file": "clock/high_only_reserve.csv",
+    "rows": 600,
+    "source": "high_only_reserve",
+    "sha256": "9ef4b84baeb0782b7ebc2479729288e4695cf92726b2ac8563502dee4b30b4fb"
+  },
+  {
+    "file": "clock/lags_1m.csv",
+    "rows": 168,
+    "source": "lags_1m",
+    "sha256": "3b7076ad5e83ff39d55e8eb918d06f79213204d5483b880c350bc21f44e39e65"
+  },
+  {
+    "file": "clock/lags_3m.csv",
+    "rows": 168,
+    "source": "lags_3m",
+    "sha256": "c2b5e70341d60e06588b02aa039e9191c8d3f89d0b0da6d2467aaf1e64de052f"
+  },
+  {
+    "file": "clock/maturity_controls.csv",
+    "rows": 70,
+    "source": "maturity_controls",
+    "sha256": "5271572cdba30c9f3a5fcabda11a4bc996afab0d32e441ea19395516cbf5ef1b"
+  },
+  {
+    "file": "clock/minute_of_hour.csv",
+    "rows": 1500,
+    "source": "minute_of_hour",
+    "sha256": "23ac990114b6f6f876f00204c731782f75a6791a8c33f6cefba0dad9067ef35b"
+  },
+  {
+    "file": "clock/observed_cycles.csv",
+    "rows": 6,
+    "source": "observed_cycles",
+    "sha256": "146f9d01c8ed66e6c9f50536ac15e53e9a9496f1f90a59a39b78b1ccf815ec55"
+  },
+  {
+    "file": "clock/offclock_30d.csv",
+    "rows": 71,
+    "source": "offclock_30d",
+    "sha256": "6710c6c602a3486b54f89990ff4c36302f36009a2c53bedb755407bbe75c7031"
+  },
+  {
+    "file": "clock/ordinary_price_signal.csv",
+    "rows": 189,
+    "source": "ordinary_price_signal",
+    "sha256": "e8eada14b2b1c798722d0cdcba4b8370f3994352ece7c47927eb5028d7e0ab1f"
+  },
+  {
+    "file": "clock/paper_alerts.csv",
+    "rows": 403,
+    "source": "paper_alerts",
+    "sha256": "f2f7f9485444ec85a3c56e78f416083b8a0864b568d9122f4f0d4aac64d42215"
+  },
+  {
+    "file": "clock/phase_matched.csv",
+    "rows": 12,
+    "source": "phase_matched",
+    "sha256": "ff09e912bd97e9a8767062c080f3973e106190fd81cb3993157c60fe5397c1af"
+  },
+  {
+    "file": "clock/post_trigger_sensitivity.csv",
+    "rows": 144,
+    "source": "post_trigger_sensitivity",
+    "sha256": "1dbc57ac048374607690e3fe217389f5d79ea6df66a204e9be8e83ffb01252c8"
+  },
+  {
+    "file": "clock/prior_check.csv",
+    "rows": 72,
+    "source": "prior_check",
+    "sha256": "284a60a81551324643f272e9f6f68667803b6a709f5c7c5eb0d6ad926240e527"
+  },
+  {
+    "file": "clock/pulse_decisions.csv",
+    "rows": 816,
+    "source": "pulse_decisions",
+    "sha256": "f46015932052904fab8e9f045afcc5fb3a4eaca62669693aee5774b56aef63aa"
+  },
+  {
+    "file": "clock/recent_volume.csv",
+    "rows": 7,
+    "source": "recent_volume",
+    "sha256": "7507c1f75b81785f965bc05768c60c0f2750e52ab8ee8d5d98575fcd4b243068"
+  },
+  {
+    "file": "clock/robust_rates.csv",
+    "rows": 768,
+    "source": "robust_rates",
+    "sha256": "0055bd9c86f3feac8941d92d84882ec4963a554b16a65e6b7774d8243af5fa98"
+  },
+  {
+    "file": "clock/rollover_checks.csv",
+    "rows": 4,
+    "source": "rollover_checks",
+    "sha256": "85c73a2dc724564903b698c019248bef366cabf64a7de34443ccb0109b3f0e1c"
+  },
+  {
+    "file": "clock/rollover_lags.csv",
+    "rows": 240,
+    "source": "rollover_lags",
+    "sha256": "cc27c458aa8d84988b1d07f61526177d13f81157bf1c05215b8502dcc647eb68"
+  },
+  {
+    "file": "clock/rollover_months.csv",
+    "rows": 52,
+    "source": "rollover_months",
+    "sha256": "30843d1422e20067e4a3261a589d55624a72a82d2a46ef412643324a5972ae31"
+  },
+  {
+    "file": "clock/rollover_price.csv",
+    "rows": 324,
+    "source": "rollover_price",
+    "sha256": "1f3fe59bf4e22bd1b497240dd21e406674cb983974c8eeadfaec074f4dfb3966"
+  },
+  {
+    "file": "clock/round_tickets.csv",
+    "rows": 17,
+    "source": "round_tickets",
+    "sha256": "52c0de50b9eda435c5082b588f4874903e4cfd7c172dbf5aa39ec0f4872d985e"
+  },
+  {
+    "file": "clock/shifted_clock.csv",
+    "rows": 500,
+    "source": "shifted_clock",
+    "sha256": "4e178acca6711743be0e76c798f38e15da7b49be859f5095f205fb9e0194a900"
+  },
+  {
+    "file": "clock/tenor_summary.csv",
+    "rows": 25,
+    "source": "tenor_summary",
+    "sha256": "18588bb9b310f31ef0973c86f78c54d13dd0ddd3e931ad4baa735d7102a5c78c"
+  },
+  {
+    "file": "clock/two_year_waves.csv",
+    "rows": 56,
+    "source": "two_year_waves",
+    "sha256": "732fa7979fa44b1a2473401acad099d9892fd79547c47027bf7a41ec612329ce"
+  },
+  {
+    "file": "clock/two_years.csv",
+    "rows": 8,
+    "source": "two_years",
+    "sha256": "83de1462d0835418e9a9afeb12331f61cb24c4caf9c778422ddacd0b99781f77"
+  },
+  {
+    "file": "clock/walk_month_1m.csv",
+    "rows": 30,
+    "source": "walk_month_1m",
+    "sha256": "a64a085f211b24d6b3e2ccf03cac47ef22d24dc3495ed0ceb7f17eddded16673"
+  },
+  {
+    "file": "clock/walk_month_3m.csv",
+    "rows": 30,
+    "source": "walk_month_3m",
+    "sha256": "34686de58a5e26bd88ee1fb2ff751d3dd1512a8c599b193873fca133c971c45c"
+  },
+  {
+    "file": "clock/windows.csv",
+    "rows": 183,
+    "source": "逐窗口核对",
+    "sha256": "4dd8b08eed0e20859606f3eea4dad9fdac578fb999cecec0a55af3c7e870b7a9"
+  },
+  {
+    "file": "initial/allocations.csv",
+    "rows": 9,
+    "source": "50万_分配对照_P25",
+    "sha256": "6b36156311084ecacaaed42a1d96af429150f5c07f05876ad66112d51b734f3f"
+  },
+  {
+    "file": "initial/short-tests.csv",
+    "rows": 88,
+    "source": "50万_短单报价与压力测试",
+    "sha256": "ab276bc182ab0be960f891c7738713a9e6553f7f5347692547c66d0888a998df"
+  },
+  {
+    "file": "initial/strategies.csv",
+    "rows": 6,
+    "source": "50万策略对照",
+    "sha256": "b5d71cd2d4c84664d7104d19cc3f6acb098edb7b08159c77ce403008bafd72e9"
+  },
+  {
+    "file": "initial/final_scenarios.csv",
+    "rows": 176,
+    "source": "final_scenarios",
+    "sha256": "ebcce80a1824458e9486758a8760b5575a325fbb2adb4f07152f6397f3e45796"
+  },
+  {
+    "file": "initial/hybrid.csv",
+    "rows": 936,
+    "source": "hybrid",
+    "sha256": "484533cfdde89b24e574c48fa37da6dd573e0a9e65b133e480878e04286fc458"
+  },
+  {
+    "file": "initial/liquid.csv",
+    "rows": 520,
+    "source": "liquid",
+    "sha256": "768fcd85fd333dd4fcc587d1a196dfa7aa6a89fa25d089921b516b251710626d"
+  },
+  {
+    "file": "initial/p25_share.csv",
+    "rows": 176,
+    "source": "p25_share",
+    "sha256": "70fd9c5341b9b9cbb290578c84ae58635f2d129b66b6af6b1729027c7eec17e0"
+  },
+  {
+    "file": "initial/panel.csv",
+    "rows": 3420,
+    "source": "panel",
+    "sha256": "01a1d869ae00905808ede7578583cef2ac161d96cc3c8f6be9c28d13757126a4"
+  },
+  {
+    "file": "initial/pools.csv",
+    "rows": 2574,
+    "source": "pools",
+    "sha256": "004d32976a37fc227e3ce1f96e5988d42d8331d674cff16724593a9baaf3b8ba"
+  },
+  {
+    "file": "initial/prices.csv",
+    "rows": 88,
+    "source": "prices",
+    "sha256": "299bed1dc656e46de8dccf9f4b4a78e5037870ac3d1525ae4f2e6fd3ccca04c4"
+  },
+  {
+    "file": "initial/repeatability.csv",
+    "rows": 70,
+    "source": "repeatability",
+    "sha256": "60f51a61379ed66995abbcb387d9a96a4b25e76f05254e2760a4263e64d33971"
+  },
+  {
+    "file": "initial/sensitivity.csv",
+    "rows": 132,
+    "source": "sensitivity",
+    "sha256": "d49ba8ed76dcc657530111c18801d836cce911f039af358984ec34dc9613a388"
+  },
+  {
+    "file": "reprice/01.csv",
+    "rows": 19,
+    "source": "01_50万USDT方案对照",
+    "sha256": "6ce5d255ee29dccfaa7393085933c17a793413c02bfd2b1d21d0613daed8a1c1"
+  },
+  {
+    "file": "reprice/02.csv",
+    "rows": 18,
+    "source": "02_仅改变报价",
+    "sha256": "07467b3ef4bcd42205bcb308038a6b385dd9fd0108fdbb28c30d142bf32b86f1"
+  },
+  {
+    "file": "reprice/03.csv",
+    "rows": 19,
+    "source": "03_获配与提前归还敏感性",
+    "sha256": "25ebb137ea793bda90bf971c8ed2fbc905989c2c5fb6715d684bf695ded49d7e"
+  },
+  {
+    "file": "reprice/04.csv",
+    "rows": 65,
+    "source": "04_逐月对照",
+    "sha256": "7c1cf08349d1451061c2771e8ddf78a1d33da3e81a6c622f3327deb2af30e88a"
+  },
+  {
+    "file": "reprice/05.csv",
+    "rows": 27,
+    "source": "05_30天固定报价和额度",
+    "sha256": "fc803d69f483380c14672a9ef862e1a776470bc82e9738efe7b1aa1daea67915"
+  },
+  {
+    "file": "reprice/06.csv",
+    "rows": 15,
+    "source": "06_重排与其他压力测试",
+    "sha256": "e177f63900aeae357e6151979a8d8ba300d6de078cbb9e30da5e15ae44e33e62"
+  },
+  {
+    "file": "reprice/adaptive.csv",
+    "rows": 378,
+    "source": "adaptive",
+    "sha256": "c3be2c1960714959f45c9f54b476173521b8e01db3fac4f43850f52d30cdfdf4"
+  },
+  {
+    "file": "reprice/frictions.csv",
+    "rows": 90,
+    "source": "frictions",
+    "sha256": "7085a09d07f88b256ba5affeafb5e9b6c8392653c373a9e1f5b7772745ba4937"
+  },
+  {
+    "file": "reprice/long_grid.csv",
+    "rows": 27,
+    "source": "long_grid",
+    "sha256": "3dee835a2eac7018787058faeb6ecaa45a5e8384ad0ffc64f9c1f992b688b339"
+  },
+  {
+    "file": "reprice/paired.csv",
+    "rows": 376,
+    "source": "paired",
+    "sha256": "5b2a621bd4c8219221744a785cd74b2b1ffd7bb813a9ce061f522ec76fa414a3"
+  },
+  {
+    "file": "reprice/repeat.csv",
+    "rows": 20,
+    "source": "repeat",
+    "sha256": "851744b8f0450c31e745fb3ed80cb1db130cd8949c148e11dc7c6c56bb7c29dc"
+  },
+  {
+    "file": "reprice/scan.csv",
+    "rows": 287,
+    "source": "scan",
+    "sha256": "8bfabb6b22b560b5a4c375130b236a1399eddc3d13e1e88fa5da6542c7b0a442"
+  },
+  {
+    "file": "reprice/settings.csv",
+    "rows": 51,
+    "source": "settings",
+    "sha256": "adc9cf96cc08108397661c3c42761e51b969b205fdbd3ebe05fde3f0275fb3a8"
+  },
+  {
+    "file": "reprice/training.csv",
+    "rows": 68,
+    "source": "training",
+    "sha256": "6538b28d26aba30470363e84bb281f43430f3691343cbe31cc1f39897f4c362f"
+  },
+  {
+    "file": "signals-30d/01.csv",
+    "rows": 30,
+    "source": "01_每日高息与期限",
+    "sha256": "09fc7aacf46310c11f0b2c2b527fcfc7420eb4c1a3db953a8ff5ca5ec08466a9"
+  },
+  {
+    "file": "signals-30d/02.csv",
+    "rows": 13,
+    "source": "02_50万近30天策略",
+    "sha256": "694fd6f58c81aa2baf2162c60128aa16ddd613103866164bd2191de3f1f409f8"
+  },
+  {
+    "file": "signals-30d/03.csv",
+    "rows": 24,
+    "source": "03_成交份额与提前还款",
+    "sha256": "fbc92cf9130849334b37c073988132fb22b323e6d2d164a294e12dfb9a534aae"
+  },
+  {
+    "file": "signals-30d/04.csv",
+    "rows": 22,
+    "source": "04_高息日计息分解",
+    "sha256": "a70bc7ec0b357b28a3dc4cc0da17826e22eb9ddde36ba48be3d4ab03bf7a519b"
+  },
+  {
+    "file": "signals-30d/05.csv",
+    "rows": 2160,
+    "source": "05_逐轮信号与提价成交",
+    "sha256": "c28e60c5d0351d7a94c5a0ec71011b495e2deef212105256194a6ed7badf730c"
+  },
+  {
+    "file": "signals-30d/06.csv",
+    "rows": 3,
+    "source": "06_排队集中程度压力测试",
+    "sha256": "a34778dda88e8f7b9ed72d1a9abcbcf67d30f7e998fe375221c4f2559b852f45"
+  },
+  {
+    "file": "signals-30d/07.csv",
+    "rows": 100,
+    "source": "07_120天需求是否接受30天报价",
+    "sha256": "21d7e167f988f26329e1a2062dbd1b65e98c396fd4b09706f6d62f3f765920c2"
+  },
+  {
+    "file": "signals-30d/08.csv",
+    "rows": 30,
+    "source": "08_逐日净息",
+    "sha256": "63dd2d34ed388d1febceafbc0f412061f95304095a4396ff43a0cddcb7e47efd"
+  },
+  {
+    "file": "signals-30d/09.csv",
+    "rows": 19,
+    "source": "09_提价与拆单参数",
+    "sha256": "dc1dc16a7cec6752104e34aeff3688882e49088102d08f29b0f8fa015b695886"
+  },
+  {
+    "file": "signals-30d/10.csv",
+    "rows": 25,
+    "source": "10_只在信号时启动的门槛",
+    "sha256": "3967d70274096df71f99218ddbdc1dec6c03f78169e3cacc9ab25987b0ca461b"
+  },
+  {
+    "file": "signals-30d/11.csv",
+    "rows": 24,
+    "source": "11_信号开启期间的净息",
+    "sha256": "b7b77dff6e06847fbc3cda13eb8fe8007ed2102f8539a63540fe48757de4fb2f"
+  },
+  {
+    "file": "signals-30d/grid.csv",
+    "rows": 135,
+    "source": "grid",
+    "sha256": "8634f6779f65cbbad79764326c7d15915f5736c0f62447ce189650104c0eeeea"
+  },
+  {
+    "file": "signals-30d/lag.csv",
+    "rows": 108,
+    "source": "lag",
+    "sha256": "d310dbc7c14bae06846b04d111e5681d5a71279c50500d1812cf3c0071210ac8"
+  },
+  {
+    "file": "signals-30d/queue_less.csv",
+    "rows": 1000,
+    "source": "queue_less",
+    "sha256": "00d7f923b69b2d9fcbe539842ce391b9e64d71f223adb39a403a42d290047408"
+  },
+  {
+    "file": "signals-30d/queue_trade.csv",
+    "rows": 1000,
+    "source": "queue_trade",
+    "sha256": "fc3c1a75617e8f096fd65adc1d82c3ec859dca0b4330dbad6f1cc3720ea60786"
+  },
+  {
+    "file": "signals-30d/queue_wave.csv",
+    "rows": 1000,
+    "source": "queue_wave",
+    "sha256": "c037a843a0b222cddd7d45877fad7a1a4eb90c9d55639b4fb0deec0e8e5e6090"
+  },
+  {
+    "file": "signals-30d/quotes.csv",
+    "rows": 147,
+    "source": "quotes",
+    "sha256": "eb78f53639be0ab7068e21193ee0d7a2b5fa32a00d6f4930e06a343cae39beab"
+  },
+  {
+    "file": "signals-30d/repeat.csv",
+    "rows": 25,
+    "source": "repeat",
+    "sha256": "0c3653a206463efa2eadf2b9c2f146aa0b16e80c2a750100e762e71b1697e3b3"
+  },
+  {
+    "file": "signals-30d/slices.csv",
+    "rows": 18,
+    "source": "slices",
+    "sha256": "61d3291c3a7aa12da04aecafafc38738820a5879cbadacf49ed651a473a5b815"
+  },
+  {
+    "file": "signals-30d/tenor.csv",
+    "rows": 95,
+    "source": "tenor",
+    "sha256": "391dd409988d85e52da307c4ceb42d89da72d581abb6ee4260b5a3180c2a0412"
+  },
+  {
+    "file": "signals-30d/windows.csv",
+    "rows": 2160,
+    "source": "windows",
+    "sha256": "34f04a202222e6eda9e90efe396b56ce4c85fc271808d88d072572222c5b8c9b"
+  },
+  {
+    "file": "signals-7d/01.csv",
+    "rows": 12,
+    "source": "01_七天策略对比",
+    "sha256": "ea41b0671ba81bd09ee677b3a896f276555dcf01937450e9b6a615451d820ee1"
+  },
+  {
+    "file": "signals-7d/02.csv",
+    "rows": 7,
+    "source": "02_逐日净息",
+    "sha256": "62e608d5a87640949631b16eec369bd7b0b460e3cc0bbf0c8d4d6b2aa1f104a6"
+  },
+  {
+    "file": "signals-7d/03.csv",
+    "rows": 7,
+    "source": "03_每日成交与利率",
+    "sha256": "21c8108ee2e5e4528509e549f33637c79dd93e755eacab76641fc2ad1569a817"
+  },
+  {
+    "file": "signals-7d/04.csv",
+    "rows": 504,
+    "source": "04_每轮监测",
+    "sha256": "b042dfb8582950a349fd5ed5a9b01ad200c1fad4b6428e3cd65a78d502e6ab37"
+  },
+  {
+    "file": "signals-7d/05.csv",
+    "rows": 26,
+    "source": "05_假设敏感性",
+    "sha256": "d27f871126fc793cd0108053fcd0cc81e23efc044ce0a3ebcfeee412648a28e1"
+  },
+  {
+    "file": "signals-7d/metrics.csv",
+    "rows": 18,
+    "source": "metrics",
+    "sha256": "5957fa92df842c1d3eb8a5993a7e940fee9675c40558fc5d75eb767e1ea291f1"
+  },
+  {
+    "file": "signals-7d/scenarios.csv",
+    "rows": 336,
+    "source": "scenarios",
+    "sha256": "b6580bee0b92db9afa1361e4132403dd8dec37a40be02407c1871c9bce575154"
+  },
+  {
+    "file": "fixed-14/01.csv",
+    "rows": 48,
+    "source": "01_固定14报价对比",
+    "sha256": "2ef4fd346ec5cfa0841cdecff3aca0a4d1e56a517f70afe6ec33ec6739635a66"
+  },
+  {
+    "file": "fixed-14/02.csv",
+    "rows": 84,
+    "source": "02_逐日净息",
+    "sha256": "6e5514d1a3b483b1dffe06b86d3c125959505b89303025e897f3b8221dcd4043"
+  },
+  {
+    "file": "fixed-14/03.csv",
+    "rows": 2248,
+    "source": "03_模拟分配明细",
+    "sha256": "5655baf0d9295242659f364e79741b7eb2731e702fe72c406f118dae81d82346"
+  },
+  {
+    "file": "fixed-14/04.csv",
+    "rows": 80,
+    "source": "04_实际借用时间与期初在贷",
+    "sha256": "d064cd78b9e5a63489645b71c261ab086e99484ab9f5e61e56270df6d424cc10"
+  },
+  {
+    "file": "fixed-14/05.csv",
+    "rows": 7,
+    "source": "05_历史主动借入",
+    "sha256": "6f40ec41c86366a292b71f6771487f6e79358b5e0857d5e2b4102b96554d143f"
+  },
+  {
+    "file": "fixed-14/07.csv",
+    "rows": 7,
+    "source": "07_收益目标与利用率",
+    "sha256": "eba5ba2beec9ad385230709f7c58e47b69c4ff95c779116bb5b0934b809c75cc"
+  },
+  {
+    "file": "baseline/01.csv",
+    "rows": 16,
+    "source": "01_同条件收益对照",
+    "sha256": "4a00f7cc133154f65cbe7de07673ed4538488c1a3a60f60d67d52587739b7a92"
+  },
+  {
+    "file": "baseline/02.csv",
+    "rows": 4,
+    "source": "02_按前23天选择静态组合",
+    "sha256": "e056caef5fd19ef892d2f389815f851bac3fb8f25362ca0cd018ab415de21659"
+  },
+  {
+    "file": "baseline/03.csv",
+    "rows": 16,
+    "source": "03_滚动七天与还款测试",
+    "sha256": "c043941859662c513a07009c591a85a82ae69cc10039fea7fffd0df7a4ea7f97"
+  },
+  {
+    "file": "baseline/04.csv",
+    "rows": 60,
+    "source": "04_关键假设变化",
+    "sha256": "d9c9fee445551333ccbf4b33215dde218b194b693c014a85e84ba95549d28b2a"
+  },
+  {
+    "file": "baseline/all_portfolios.csv",
+    "rows": 315,
+    "source": "all_portfolios",
+    "sha256": "401b1535e0cb1f8ee72afe6e50ff12650a2e04d5499169781ce8035671cdeb28"
+  },
+  {
+    "file": "baseline/audit_hours.csv",
+    "rows": 720,
+    "source": "audit_hours",
+    "sha256": "7ac63a14f8b2bb63a035cd0d471805e2382d9c4341b3e184b4d113da5f763ec3"
+  },
+  {
+    "file": "baseline/audit_signals.csv",
+    "rows": 2160,
+    "source": "audit_signals",
+    "sha256": "516344afa40e81157013c31b2e966f34ac42d535946235bc1cbfe5d072293757"
+  },
+  {
+    "file": "baseline/by_day.csv",
+    "rows": 133,
+    "source": "by_day",
+    "sha256": "a9696eead1a3f0b65ced4c37efdaec61a120ffa13d2d92ed29655a92322cb715"
+  },
+  {
+    "file": "baseline/comparison.csv",
+    "rows": 40,
+    "source": "comparison",
+    "sha256": "c42c81cfc6fc49b7d1614ec527415eb71f0724c965731115958887c6e5c24f19"
+  },
+  {
+    "file": "baseline/decisions.csv",
+    "rows": 4,
+    "source": "decisions",
+    "sha256": "67365019ba3f454a692c0565f92f64bc5534d65aeca641640d34157d345ebeba"
+  },
+  {
+    "file": "baseline/future.csv",
+    "rows": 12,
+    "source": "future",
+    "sha256": "1bd92f500eb7df9efef61eadb5d56bb197cf61e9fdc1f8e9e9b25b78b406fd98"
+  },
+  {
+    "file": "baseline/future_check.csv",
+    "rows": 4,
+    "source": "future_check",
+    "sha256": "ba976718384c5aa433a57fde1c833dcb29c6adefea57a651926f5ffe0c79bfb7"
+  },
+  {
+    "file": "baseline/independent.csv",
+    "rows": 19,
+    "source": "independent",
+    "sha256": "f47be655129688dcaafb9db1ccd77871c7b9dd7b98d5ae03799ffe20eb8ba688"
+  },
+  {
+    "file": "baseline/lifetimes.csv",
+    "rows": 480,
+    "source": "lifetimes",
+    "sha256": "f11fa1cc48c5420d9985a6c694bf26f12fccb554ac556c0baaf26a83931fb746"
+  },
+  {
+    "file": "baseline/old_breakdown.csv",
+    "rows": 56,
+    "source": "old_breakdown",
+    "sha256": "ccd7b5d446e4b6f1925cee1d9b4f765df0efc506af6ce6130c54106483d7d5fd"
+  },
+  {
+    "file": "baseline/old_daily.csv",
+    "rows": 168,
+    "source": "old_daily",
+    "sha256": "d9c9d91edfdd15b258a2cccd23a02a0eca8ac0bb65990bb9fc3372873ab2db02"
+  },
+  {
+    "file": "baseline/passive_carry.csv",
+    "rows": 1324,
+    "source": "passive_carry",
+    "sha256": "8e3d16e272ae3e38728beec5f07c40d434cd3df0dd7fa5705659def5c25d2e9b"
+  },
+  {
+    "file": "baseline/rolling.csv",
+    "rows": 96,
+    "source": "rolling",
+    "sha256": "17e0cd634b060d2573b8ee16dc975576e804ee22db1cf2c16f72b10b76456d91"
+  },
+  {
+    "file": "baseline/static_grid.csv",
+    "rows": 5296,
+    "source": "static_grid",
+    "sha256": "e8029e775a159f821f1698db8888e51223c2c73f5648d41fc730ea6c6905862f"
+  },
+  {
+    "file": "baseline/stress.csv",
+    "rows": 360,
+    "source": "stress",
+    "sha256": "120fd98b2aaed2b0aa9c07778da1ba2be1a4c1894da6353de607148374597676"
+  },
+  {
+    "file": "baseline/tuning_sensitivity.csv",
+    "rows": 240,
+    "source": "tuning_sensitivity",
+    "sha256": "a16360791f11ce5d2286c36a74222d94412c4cabea718e8325120121da38c00d"
+  }
+]

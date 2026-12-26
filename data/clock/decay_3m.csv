@@ -1,0 +1,14 @@
+kind,left,right,n,hits,next_p,days_hit,qty
+lag_since_last_hit_windows,1,1,183,112,0.612021858,17,155171262
+lag_since_last_hit_windows,2,2,71,23,0.323943662,14,24876356.2
+lag_since_last_hit_windows,3,3,48,6,0.125,5,6403770.76
+lag_since_last_hit_windows,4,6,118,9,0.0762711864,8,18620180
+lag_since_last_hit_windows,7,18,326,12,0.036809816,10,36049292
+lag_since_last_hit_windows,19,72,914,6,0.00656455142,6,3992731.39
+lag_since_last_hit_windows,73,1000000,24620,15,0.000609260764,15,100631106
+consecutive_before,0,0,26097,71,0.00272061923,25,190573436
+consecutive_before,1,1,71,37,0.521126761,16,52018962.8
+consecutive_before,2,2,37,20,0.540540541,11,33773656.4
+consecutive_before,3,3,20,14,0.7,9,28114118.7
+consecutive_before,4,6,28,19,0.678571429,6,18277775.8
+consecutive_before,7,1000,27,22,0.814814815,4,22986748.5

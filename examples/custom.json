@@ -1,0 +1,6 @@
+[
+  {"name":"floating","kind":"frr","days":30,"weightPct":60},
+  {"name":"low","kind":"fixed","days":120,"aprPct":12,"weightPct":10},
+  {"name":"ordinary","kind":"fixed","days":120,"aprPct":14.1985,"weightPct":15},
+  {"name":"high","kind":"fixed","days":120,"aprPct":182.5,"weightPct":10,"high":true,"renew":false}
+]
